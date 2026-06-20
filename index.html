@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pulpis</title>
+  <link rel="stylesheet" href="style.css?v=10" />
+</head>
+<body>
+
+  <div id="game">
+
+    <img id="background" src="assets/backgrounds/bg_ocean.png" alt="Fondo">
+
+    <div id="score"></div>
+
+    <img id="pulpis" src="assets/pulpis/idle/idle_0001.png" alt="Pulpis">
+
+    <div id="messageLayer">
+      <img id="messageSprite" src="" alt="">
+    </div>
+
+    <div id="restartLayer">
+      <button id="restartButton">
+        <img src="assets/ui/messages/otra_vez/otra_vez.png" alt="¿Otra vez?">
+      </button>
+    </div>
+
+    <div id="controls">
+      <button id="leftBtn">
+        <img src="assets/ui/arrow_left.png" alt="Izquierda">
+      </button>
+
+      <button id="rightBtn">
+        <img src="assets/ui/arrow_right.png" alt="Derecha">
+      </button>
+    </div>
+
+    <div id="startScreen">
+      <img id="startBackground" src="assets/ui/start/fondo_inicio.png" alt="Inicio">
+
+      <button id="startButton">
+        <img src="assets/ui/start/btn_jugar.png" alt="Jugar">
+      </button>
+
+      <button id="btnCantar">
+        <img src="assets/ui/start/btn_cantar.png" alt="Cantar">
+      </button>
+
+      <img id="loadingText" src="assets/ui/start/txt_cargando_burbujas.png" alt="Cargando burbujas">
+    </div>
+
+  </div>
+
+  <script src="game.js?v=10"></script>
+
+</body>
+</html>
